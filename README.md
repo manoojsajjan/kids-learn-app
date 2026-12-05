@@ -28,7 +28,7 @@ Built using **React.js, Vite, Tailwind CSS, and Framer Motion**, the project foc
 ## [ A ] Overview of kids learning application
   <!-- ![Overview](./images/overview.png) -->
   ### 1. Home Page
-  ![HomePage](./documentation/kidslearnhome.png)
+  ![HomePage](../documentation/kidslearnhome.png)
 
   ### 2. Alphabets Learning Page
   ![AlphabetsPage](./documentation/kidslearnalpha.png)
