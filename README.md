@@ -31,19 +31,19 @@ Built using **React.js, Vite, Tailwind CSS, and Framer Motion**, the project foc
   ![HomePage](latest/documentation/kidslearnalpha.png)
 
   ### 2. Alphabets Learning Page
-  ![AlphabetsPage](./documentation/kidslearnalpha.png)
+  ![AlphabetsPage](latest/documentation/kidslearnalpha.png)
 
   ### 3. Animal Name Learning Page
-  ![AnimalPage](./documentation/kidslearnanimal.png)
+  ![AnimalPage](latest/documentation/kidslearnanimal.png)
 
    ### 4. Colors Learning Page
-  ![ColorsPage](./documentation/kidslearncolor.png)
+  ![ColorsPage](latest/documentation/kidslearncolor.png)
 
   ### 5. Numbers Learning Page
-  ![NumbersPage](./documentation/kidslearnnum.png)
+  ![NumbersPage](latest/documentation/kidslearnnum.png)
 
   ### 6. Quize Page
-  ![QuizePage](./documentation/kidslearnquize.png)
+  ![QuizePage](latest/documentation/kidslearnquize.png)
 
   
 
